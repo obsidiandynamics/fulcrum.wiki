@@ -16,7 +16,7 @@
    id="svg8"
    inkscape:version="0.92.1 r"
    sodipodi:docname="fulcrum-logo.svg"
-   inkscape:export-filename="/Users/emil/code/socketx.wiki/images/socketx-logo.png"
+   inkscape:export-filename="/Users/emil/code/wiki/fulcrum.wiki/images/fulcrum-logo.png"
    inkscape:export-xdpi="244.56"
    inkscape:export-ydpi="244.56">
   <defs
@@ -29,8 +29,8 @@
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
      inkscape:zoom="2.67"
-     inkscape:cx="23.526579"
-     inkscape:cy="93.558055"
+     inkscape:cx="36.260661"
+     inkscape:cy="48.614235"
      inkscape:document-units="mm"
      inkscape:current-layer="layer1"
      showgrid="false"
@@ -54,7 +54,7 @@
         <dc:format>image/svg+xml</dc:format>
         <dc:type
            rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
-        <dc:title></dc:title>
+        <dc:title />
       </cc:Work>
     </rdf:RDF>
   </metadata>
@@ -68,21 +68,21 @@
        inkscape:connector-curvature="0"
        id="path4491"
        d="M 8.3503061,16.704362 16.040876,21.191081 23.779658,16.641259 16.085385,12.1502 Z"
-       style="fill:#04f0fe;fill-opacity:0.86274511;fill-rule:evenodd;stroke:#000000;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
+       style="fill:#00f0fe;fill-opacity:0.86274511;fill-rule:evenodd;stroke:#000000;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1" />
     <path
-       style="fill:#cb00e8;fill-opacity:0.8627451;fill-rule:evenodd;stroke:#000000;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       style="fill:#cb00e8;fill-opacity:0.86274511;fill-rule:evenodd;stroke:#000000;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
        d="m 23.773431,16.612159 -7.715713,4.550225 -0.01534,7.657134 7.700529,-4.52325 z"
        id="path4493"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="ccccc" />
     <path
-       style="fill:#0093f4;fill-opacity:0.8627451;fill-rule:evenodd;stroke:#000000;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       style="fill:#0093f7;fill-opacity:0.86274511;fill-rule:evenodd;stroke:#000000;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
        d="m 8.3609751,11.20139 7.6905799,4.486718 11.4214,-6.738267 -7.726289,-4.403082 z"
        id="path4495"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="ccccc" />
     <path
-       style="fill:#4a00f0;fill-opacity:0.8627451;fill-rule:evenodd;stroke:#000000;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       style="fill:#401df3;fill-opacity:0.86274511;fill-rule:evenodd;stroke:#000000;stroke-width:0;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
        d="m 8.3793671,11.209977 -0.0075,5.554922 7.7207789,4.497797 0.01412,-5.562927 z"
        id="path4590"
        inkscape:connector-curvature="0"
